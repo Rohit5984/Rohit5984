@@ -7,7 +7,7 @@ Free, secure, and privacy-focused tools — built in Nepal 🇳🇵
 <br/>
 
 [![Check Out My Repositories](https://img.shields.io/badge/Check_Out_My_Repositories-00C6FF?style=for-the-badge&logo=github&logoColor=white&labelColor=0d1117)](https://github.com/Rohit5984?tab=repositories)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0d1117)](https://www.linkedin.com/in/your-linkedin-username/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0d1117)](https://www.linkedin.com/in/rohit-mandal-6336923b1/)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0d1117)](mailto:rohitmandal5984@gmail.com)
 
 <br/>
