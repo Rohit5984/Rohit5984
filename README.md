@@ -1,34 +1,36 @@
 <div align="center">
-
-# Rohit Kr. Mandal
-**FOSS Developer &amp; Cybersecurity Researcher** • Biratnagar, Nepal 🇳🇵  
-Building free, secure, and privacy-focused open-source tools.
-
-[![Check Out My Repositories](https://img.shields.io/badge/Check_Out_My_Repositories-0f172a?style=for-the-badge&logo=github&logoColor=e2e8f0)](https://github.com/Rohit5984?tab=repositories)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0f172a?style=for-the-badge&logo=linkedin&logoColor=38bdf8)](https://www.linkedin.com/in/your-linkedin-username/)
-[![Email](https://img.shields.io/badge/Email-rohitmandal5984-0f172a?style=for-the-badge&logo=gmail&logoColor=a78bfa)](mailto:rohitmandal5984@gmail.com)
-
+  <h1>Rohit Kr. Mandal</h1>
+  <p><strong>FOSS Developer &amp; Cybersecurity Researcher</strong> • Nepal 🇳🇵</p>
+  <p>Building lightweight, privacy-first Windows utilities, automation tooling, and offline AI workflows.</p>
+  
+  <a href="https://github.com/Rohit5984?tab=repositories">
+    <img src="https://img.shields.io/badge/Repositories-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  </a>
+  <a href="https://www.linkedin.com/in/your-linkedin-username/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="mailto:rohitmandal5984@gmail.com">
+    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
 </div>
 
 ---
 
-### Focus & Capabilities
-
-- **Systems & Desktop:** `C` · `C# (.NET / WPF)` · `Rust` · `Tauri v2` · `Flutter (Windows)`
-- **Automation & Packaging:** `PowerShell` · `Inno Setup` · `Git`
-- **Security & Lab Work:** `Kali Linux` · `VirtualBox` · `Port & Network Monitoring` · `Windows Hardening`
-
 ### GitHub Activity
 
 <div align="center">
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=Rohit5984&show_icons=true&theme=github_dark&hide_border=true&bg_color=0d1117" alt="GitHub Stats" />
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Rohit5984&layout=compact&theme=github_dark&hide_border=true&bg_color=0d1117" alt="Top Languages" />
+  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=Rohit5984&show_icons=true&theme=github_dark&hide_border=true&bg_color=0d1117" />
+  <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Rohit5984&layout=compact&theme=github_dark&hide_border=true&bg_color=0d1117" />
 </div>
+
+<br/>
 
 <div align="center">
   <img src="https://raw.githubusercontent.com/Rohit5984/Rohit5984/output/github-snake.svg" width="100%" alt="Contribution snake" />
 </div>
 
-### Security & Responsible Disclosure
+---
 
-Report vulnerabilities privately via **[rohitmandal5984@gmail.com](mailto:rohitmandal5984@gmail.com)** before opening a public issue. Include reproduction steps and impact scope.
+### 🔐 Security & Contact
+
+- **Responsible Disclosure:** Found a vulnerability in any of my projects? Please email [rohitmandal5984@gmail.com](mailto:rohitmandal5984@gmail.com) directly rather than opening a public issue.
